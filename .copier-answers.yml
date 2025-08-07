@@ -1,0 +1,9 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 4.4.6
+_src_path: https://github.com/epics-containers/ioc-template
+description: The Generic IOC for the lakeshore 340 temperature controller
+git_platform: github.com
+github_org: srishtysajeev
+name: ioc-lakeshore340
+repo_uri: git@github.com:srishtysajeev/ioc-lakeshore340.git
+rtems: false
